@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Poster AutiPlan - Kelompok 8 Offering G6</title>
+<style>
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 1240px;
+    height: 1754px;
+    overflow: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #183B4A;
+    background: linear-gradient(165deg, #F5FAFB 0%, #EAF4F6 48%, #E2F0F3 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .poster {
+    position: relative;
+    width: 1240px;
+    height: 1754px;
+    padding: 28px 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    overflow: hidden;
+  }
+
+  /* Subtle Ocean Calm decorative background waves */
+  .bg-wave-top {
+    position: absolute;
+    top: -40px;
+    right: -60px;
+    width: 520px;
+    height: 520px;
+    opacity: 0.45;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .bg-wave-bottom {
+    position: absolute;
+    bottom: -60px;
+    left: -80px;
+    width: 620px;
+    height: 460px;
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .band {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ==================== BAND 1: HEADER ==================== */
+  .header {
+    background: linear-gradient(125deg, #153645 0%, #245B6E 55%, #378194 100%);
+    border-radius: 22px;
+    padding: 18px 24px;
+    display: grid;
+    grid-template-columns: 148px 1fr 128px;
+    align-items: center;
+    gap: 20px;
+    color: #FFFFFF;
+    box-shadow: 0 12px 28px rgba(24, 59, 74, 0.16);
+    border: 1.5px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .logo-app-card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 10px 12px;
+    height: 124px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(15, 38, 48, 0.22);
+  }
+  .logo-app-card img {
+    max-width: 100%;
+    max-height: 104px;
+    object-fit: contain;
+    display: block;
+  }
+
+  .header-center {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.75px;
+    color: #DCF1F5;
+    text-transform: uppercase;
+  }
+  .title-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .title-row h1 {
+    font-family: 'Lexend', sans-serif;
+    font-size: 46px;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.6px;
+    color: #FFFFFF;
+  }
+  .version-pill {
+    background: #CFEBF0;
+    color: #163E4E;
+    font-family: 'Lexend', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .header-sub {
+    font-size: 14.5px;
+    line-height: 1.42;
+    color: #E7F5F8;
+    font-weight: 400;
+    max-width: 780px;
+  }
+
+  .logo-um-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  .logo-um-circle {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(15, 38, 48, 0.22);
+  }
+  .logo-um-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .logo-um-label {
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.5px;
+    font-weight: 500;
+    color: #D6EFF4;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* ==================== SHARED CARD STYLES ==================== */
+  .card {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1.5px solid #CFE3E9;
+    border-radius: 18px;
+    padding: 15px 18px;
+    box-shadow: 0 6px 18px rgba(32, 82, 98, 0.06);
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .sec-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #183B4A;
+    letter-spacing: -0.1px;
+  }
+  .sec-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #2E7487;
+    flex-shrink: 0;
+  }
+  .sec-tag {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.5px;
+    font-weight: 500;
+    color: #2E7487;
+    background: #E8F4F7;
+    border: 1px solid #C5E0E8;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  /* ==================== BAND 2: MASALAH & FITUR ==================== */
+  .band2 {
+    display: grid;
+    grid-template-columns: 1.18fr 1fr;
+    gap: 14px;
+  }
+
+  .problem-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .problem-item {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 10px;
+    align-items: start;
+    background: #F4FAFB;
+    border: 1px solid #D9ECF1;
+    border-radius: 12px;
+    padding: 8px 11px;
+  }
+  .problem-item.highlight {
+    background: #E9F5F7;
+    border-color: #B6DBE4;
+  }
+  .p-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #D8ECF1;
+    color: #1F5768;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+  }
+  .problem-item.highlight .p-icon {
+    background: #2E7487;
+    color: #FFFFFF;
+  }
+  .p-text {
+    font-size: 11.8px;
+    line-height: 1.38;
+    color: #254B5A;
+  }
+  .p-text strong {
+    color: #153645;
+    font-weight: 600;
+  }
+
+  .right-b2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 9px;
+  }
+  .theme-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .theme-pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 9px;
+    border-radius: 11px;
+    border: 1px solid #D5E8EE;
+    background: #F7FBFC;
+  }
+  .swatch {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1.5px solid rgba(24, 59, 74, 0.14);
+  }
+  .swatch.ocean { background: linear-gradient(135deg, #9CC8D4, #5E98A8); }
+  .swatch.sunny { background: linear-gradient(135deg, #B8DFBF, #6CAE7C); }
+  .swatch.warm  { background: linear-gradient(135deg, #F5DEC0, #DDA86E); }
+  .theme-info {
+    display: flex;
+    flex-direction: column;
+  }
+  .theme-name {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #183B4A;
+    line-height: 1.15;
+  }
+  .theme-desc {
+    font-size: 9.5px;
+    color: #4E7280;
+    line-height: 1.2;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 7px;
+  }
+  .feat-chip {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #F2F9FA;
+    border: 1px solid #D3E7ED;
+    border-radius: 10px;
+    padding: 7px 9px;
+    font-size: 11.2px;
+    font-weight: 500;
+    color: #1B4454;
+    line-height: 1.22;
+  }
+  .feat-num {
+    width: 19px;
+    height: 19px;
+    border-radius: 6px;
+    background: #2E7487;
+    color: #FFFFFF;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ==================== BAND 3: HERO SISI ANAK ==================== */
+  .hero-stage {
+    background: linear-gradient(180deg, #FFFFFF 0%, #EDF6F8 100%);
+    border: 1.5px solid #C6E0E8;
+    border-radius: 22px;
+    padding: 15px 20px 16px;
+    box-shadow: 0 10px 26px rgba(32, 82, 98, 0.08);
+  }
+  .phones-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+  .phone-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+  }
+  .phone-bezel {
+    width: 196px;
+    background: linear-gradient(160deg, #253D49 0%, #152730 100%);
+    border-radius: 26px;
+    padding: 8px;
+    box-shadow: 0 14px 26px rgba(21, 39, 48, 0.2), inset 0 0 0 1.5px rgba(255, 255, 255, 0.15);
+    position: relative;
+  }
+  .phone-speaker {
+    width: 48px;
+    height: 4px;
+    border-radius: 999px;
+    background: #395563;
+    margin: 0 auto 5px;
+  }
+  .phone-screen {
+    width: 180px;
+    height: 408px;
+    border-radius: 19px;
+    overflow: hidden;
+    background: #EEF5F6;
+  }
+  .phone-screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+  .phone-cap {
+    text-align: center;
+    padding: 0 4px;
+  }
+  .phone-cap-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 12.2px;
+    font-weight: 600;
+    color: #183B4A;
+    margin-bottom: 2px;
+  }
+  .phone-cap-desc {
+    font-size: 10.6px;
+    line-height: 1.3;
+    color: #466B79;
+  }
+
+  /* ==================== BAND 4: PENGASUH + DT & UJI COBA ==================== */
+  .band4 {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 14px;
+    align-items: stretch;
+  }
+
+  .parent-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .parent-screens {
+    display: grid;
+    grid-template-columns: 0.88fr 1.12fr;
+    gap: 14px;
+    align-items: start;
+  }
+  .p-frame-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+  }
+  .p-frame {
+    background: #F6F9FA;
+    border: 1.5px solid #C9E0E7;
+    border-radius: 16px;
+    padding: 6px;
+    box-shadow: 0 8px 18px rgba(24, 59, 74, 0.09);
+    height: 294px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .p-frame img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 11px;
+    display: block;
+  }
+  .p-cap-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11.8px;
+    font-weight: 600;
+    color: #183B4A;
+    text-align: center;
+  }
+  .p-cap-desc {
+    font-size: 10.2px;
+    line-height: 1.28;
+    color: #4A6E7C;
+    text-align: center;
+  }
+  .tech-bar {
+    margin-top: 8px;
+    background: #EEF6F8;
+    border: 1px solid #CEE3EA;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.3px;
+    font-weight: 500;
+    color: #215769;
+    text-align: center;
+  }
+
+  .right-b4 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .dt-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+  }
+  .dt-step {
+    background: #F3FAFB;
+    border: 1px solid #CFE5EC;
+    border-radius: 11px;
+    padding: 7px 6px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    position: relative;
+  }
+  .dt-step-num {
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.5px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: #2E7487;
+    border-radius: 999px;
+    padding: 2px 6px;
+    align-self: center;
+  }
+  .dt-step-name {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.8px;
+    font-weight: 600;
+    color: #183B4A;
+  }
+  .dt-step-sub {
+    font-size: 9.4px;
+    line-height: 1.22;
+    color: #4D717F;
+  }
+
+  .eval-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .kpi-box {
+    border-radius: 13px;
+    padding: 9px 12px;
+    background: linear-gradient(135deg, #1E5466 0%, #2E7487 100%);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .kpi-box.soft {
+    background: #E9F5F7;
+    border: 1.5px solid #B7DCE5;
+    color: #183B4A;
+  }
+  .kpi-val {
+    font-family: 'Lexend', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.5px;
+  }
+  .kpi-lbl {
+    font-size: 10.2px;
+    line-height: 1.26;
+  }
+  .kpi-lbl strong {
+    display: block;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.8px;
+    font-weight: 600;
+  }
+
+  .bars-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .bar-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .bar-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.6px;
+    font-weight: 500;
+    color: #214959;
+  }
+  .bar-top span:last-child {
+    font-family: 'Lexend', sans-serif;
+    font-weight: 600;
+    color: #1A5062;
+  }
+  .bar-track {
+    width: 100%;
+    height: 8px;
+    background: #E4F1F4;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #5BA0B1 0%, #246376 100%);
+  }
+  .bar-fill.best {
+    background: linear-gradient(90deg, #3D968A 0%, #1E6D64 100%);
+  }
+  .bar-fill.priority {
+    background: linear-gradient(90deg, #92BAC5 0%, #5B8C9B 100%);
+  }
+
+  /* ==================== BAND 5: FOOTER ==================== */
+  .footer-card {
+    background: #FFFFFF;
+    border: 1.5px solid #C4DFE7;
+    border-top: 5px solid #246174;
+    border-radius: 18px;
+    padding: 14px 18px;
+    display: grid;
+    grid-template-columns: 1fr 278px;
+    gap: 18px;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(24, 59, 74, 0.07);
+  }
+  .team-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #183B4A;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .team-badge {
+    font-size: 10.5px;
+    font-weight: 500;
+    color: #2E7487;
+    background: #EAF5F7;
+    border: 1px solid #CBE3EA;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  .team-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+  }
+  .team-table th {
+    text-align: left;
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.8px;
+    font-weight: 600;
+    color: #497180;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 4px 8px;
+    background: #EFF7F9;
+    border-bottom: 1.5px solid #CFE4EB;
+  }
+  .team-table td {
+    padding: 4.5px 8px;
+    border-bottom: 1px solid #E8F2F5;
+    color: #1A3E4D;
+  }
+  .team-table tr:last-child td {
+    border-bottom: none;
+  }
+  .td-name { font-weight: 600; }
+  .td-nim  { font-family: 'Lexend', sans-serif; font-size: 10.6px; color: #2D5C6D; }
+  .td-role {
+    font-weight: 600;
+    color: #1E5D70;
+  }
+  .lecturer-bar {
+    margin-top: 7px;
+    padding: 6px 10px;
+    background: #F2F9FA;
+    border: 1px solid #D5E8EE;
+    border-radius: 9px;
+    font-size: 10.8px;
+    color: #234D5D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .lecturer-bar strong {
+    color: #143745;
+  }
+
+  .qr-panel {
+    background: #F3FAFB;
+    border: 1.5px solid #CBE3EA;
+    border-radius: 14px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .qr-head {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #183B4A;
+    text-align: center;
+  }
+  .qr-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+  .qr-item {
+    background: #FFFFFF;
+    border: 1px solid #D4E7ED;
+    border-radius: 11px;
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  .qr-item img {
+    width: 104px;
+    height: 104px;
+    display: block;
+  }
+  .qr-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.8px;
+    font-weight: 600;
+    color: #183B4A;
+    line-height: 1.1;
+  }
+  .qr-sub {
+    font-size: 9.2px;
+    color: #537886;
+    line-height: 1.1;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+  <!-- Decorative subtle SVG waves -->
+  <svg class="bg-wave-top" viewBox="0 0 400 400" fill="none">
+    <circle cx="280" cy="110" r="190" fill="#CBE5EC"/>
+    <circle cx="330" cy="180" r="130" fill="#B9DCE6"/>
+  </svg>
+  <svg class="bg-wave-bottom" viewBox="0 0 500 350" fill="none">
+    <path d="M0 240 C120 140, 260 300, 460 190 L500 350 L0 350 Z" fill="#C9E4EC"/>
+  </svg>
+
+  <!-- BAND 1: HEADER -->
+  <header class="band header">
+    <div class="logo-app-card">
+      <img src="assets/logo_autiplan_trim.jpg" alt="Logo AutiPlan" />
+    </div>
+    <div class="header-center">
+      <div class="eyebrow">Pameran Inovasi · Manajemen Inovasi Pendidikan · Offering G6 · Kelompok 8 · 2026</div>
+      <div class="title-row">
+        <h1>AutiPlan</h1>
+        <span class="version-pill">Android APK v1.0.0 · Flutter + Firebase</span>
+      </div>
+      <p class="header-sub">
+        Aplikasi penjadwalan visual tenang dua sisi untuk membantu anak dengan <strong>Autism Spectrum Disorder (ASD)</strong> dan <em>caregiver</em> mengelola rutinitas sehari-hari tanpa cemas akibat perubahan mendadak.
+      </p>
+    </div>
+    <div class="logo-um-wrap">
+      <div class="logo-um-circle">
+        <img src="assets/logo_um.png" alt="Logo Universitas Negeri Malang" />
+      </div>
+      <div class="logo-um-label">Universitas Negeri<br/>Malang</div>
+    </div>
+  </header>
+
+  <!-- BAND 2: MASALAH & SOLUSI + TEMA & 6 FITUR -->
+  <section class="band band2">
+    <div class="card">
+      <div class="sec-head">
+        <div class="sec-title"><span class="sec-dot"></span>Latar Belakang &amp; Inovasi Solusi</div>
+        <span class="sec-tag">Tahap Define &amp; Ideate</span>
+      </div>
+      <div class="problem-list">
+        <div class="problem-item">
+          <div class="p-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div class="p-text"><strong>Tantangan Anak ASD:</strong> Sangat bergantung pada rutinitas yang konsisten; perubahan jadwal mendadak memicu kaget, cemas, penurunan <em>mood</em>, dan kebingungan langkah lanjutan.</div>
+        </div>
+        <div class="problem-item">
+          <div class="p-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div class="p-text"><strong>Celah Solusi Lama:</strong> Kalender umum terlalu padat tombol dan memunculkan <em>pop-up</em> agresif, sedangkan jadwal tempel dinding di SLB bersifat statis tanpa notifikasi <em>real-time</em>.</div>
+        </div>
+        <div class="problem-item highlight">
+          <div class="p-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="p-text"><strong>Solusi AutiPlan:</strong> Sistem dua peran (<strong>Pengasuh ↔ Anak</strong>) dengan jadwal visual pastel lembut, ceklis langkah mandiri, banner komparatif <strong>"Dulu → Sekarang"</strong>, dan tombol darurat.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card right-b2">
+      <div>
+        <div class="sec-head" style="margin-bottom: 8px;">
+          <div class="sec-title"><span class="sec-dot"></span>3 Tema Sensorik Ramah Mata</div>
+          <span class="sec-tag">Calm Sensory UI</span>
+        </div>
+        <div class="theme-strip">
+          <div class="theme-pill">
+            <span class="swatch ocean"></span>
+            <div class="theme-info">
+              <span class="theme-name">Ocean Calm</span>
+              <span class="theme-desc">Biru laut sejuk</span>
+            </div>
+          </div>
+          <div class="theme-pill">
+            <span class="swatch sunny"></span>
+            <div class="theme-info">
+              <span class="theme-name">Sunny Meadow</span>
+              <span class="theme-desc">Hijau damai</span>
+            </div>
+          </div>
+          <div class="theme-pill">
+            <span class="swatch warm"></span>
+            <div class="theme-info">
+              <span class="theme-name">Warm Sunrise</span>
+              <span class="theme-desc">Krem lembut</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-head" style="margin-bottom: 7px;">
+          <div class="sec-title"><span class="sec-dot"></span>6 Fitur Utama Aplikasi</div>
+        </div>
+        <div class="features-grid">
+          <div class="feat-chip"><span class="feat-num">1</span>Jadwal Visual &amp; Ceklis Langkah</div>
+          <div class="feat-chip"><span class="feat-num">2</span>Banner Kalm "Dulu → Sekarang"</div>
+          <div class="feat-chip"><span class="feat-num">3</span>Manajemen Multi-Anak &amp; 9 Ikon</div>
+          <div class="feat-chip"><span class="feat-num">4</span>Pengingat Transisi 15 Menit</div>
+          <div class="feat-chip"><span class="feat-num">5</span>Status "Sudah Dilihat Anak"</div>
+          <div class="feat-chip"><span class="feat-num">6</span>Tombol Darurat 1 Sentuhan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 3: HERO SHOWCASE SISI ANAK -->
+  <section class="band hero-stage">
+    <div class="sec-head" style="margin-bottom: 12px;">
+      <div class="sec-title" style="font-size: 15.5px;"><span class="sec-dot"></span>ANTARMUKA SISI ANAK · RAMAH SENSORIK &amp; TANPA POP-UP MENGEJUTKAN</div>
+      <span class="sec-tag">Tema Ocean Calm · Ubin Ikon 48dp · Desain Figma &amp; Flutter</span>
+    </div>
+    <div class="phones-row">
+      <div class="phone-col">
+        <div class="phone-bezel">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <img src="assets/anak_6.png" alt="Jadwal Hari Ini Anak" />
+          </div>
+        </div>
+        <div class="phone-cap">
+          <div class="phone-cap-title">1. Jadwal Hari Ini</div>
+          <div class="phone-cap-desc">Urutan kegiatan visual, penanda "Sekarang", &amp; tombol darurat</div>
+        </div>
+      </div>
+
+      <div class="phone-col">
+        <div class="phone-bezel">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <img src="assets/anak_3.png" alt="Perubahan Jadwal Dulu Sekarang" />
+          </div>
+        </div>
+        <div class="phone-cap">
+          <div class="phone-cap-title">2. Perubahan "Dulu → Sekarang"</div>
+          <div class="phone-cap-desc">Perbandingan lembut + alasan tenang tanpa pop-up kaget</div>
+        </div>
+      </div>
+
+      <div class="phone-col">
+        <div class="phone-bezel">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <img src="assets/anak_2.png" alt="Detail Aktivitas & Ceklis Langkah" />
+          </div>
+        </div>
+        <div class="phone-cap">
+          <div class="phone-cap-title">3. Detail &amp; Ceklis Langkah</div>
+          <div class="phone-cap-desc">Panduan bernomor 1–3 agar anak mandiri menandai selesai</div>
+        </div>
+      </div>
+
+      <div class="phone-col">
+        <div class="phone-bezel">
+          <div class="phone-speaker"></div>
+          <div class="phone-screen">
+            <img src="assets/anak_4.png" alt="Tombol Darurat Cepat" />
+          </div>
+        </div>
+        <div class="phone-cap">
+          <div class="phone-cap-title">4. Tombol Darurat Cepat</div>
+          <div class="phone-cap-desc">Satu sentuhan langsung menelepon pengasuh saat panik</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 4: SISI PENGASUH + DESIGN THINKING & HASIL UJI COBA -->
+  <section class="band band4">
+    <div class="card parent-card">
+      <div class="sec-head" style="margin-bottom: 10px;">
+        <div class="sec-title"><span class="sec-dot"></span>Antarmuka Sisi Pengasuh (Caregiver)</div>
+        <span class="sec-tag">Sinkron Real-Time</span>
+      </div>
+      <div class="parent-screens">
+        <div class="p-frame-col">
+          <div class="p-frame">
+            <img src="assets/ot03_clean.png" alt="Beranda Pengasuh" />
+          </div>
+          <div class="p-cap-title">Beranda &amp; Status Terbaca</div>
+          <div class="p-cap-desc">Profil multi-anak (Rafi &amp; Atalia), progres harian, &amp; status "Sudah Dilihat Anak"</div>
+        </div>
+        <div class="p-frame-col">
+          <div class="p-frame">
+            <img src="assets/ot11_crop.png" alt="Ubah Jadwal dan Pratinjau" />
+          </div>
+          <div class="p-cap-title">Ubah Jadwal &amp; Pratinjau HP Anak</div>
+          <div class="p-cap-desc">Pesan penenang maks. 120 karakter disertai pratinjau langsung "Dulu → Sekarang"</div>
+        </div>
+      </div>
+      <div class="tech-bar">
+        Flutter (Android APK) · Firebase Auth · Cloud Firestore · FCM · Lexend &amp; Inter · Lucide Icons
+      </div>
+    </div>
+
+    <div class="right-b4">
+      <div class="card">
+        <div class="sec-head" style="margin-bottom: 8px;">
+          <div class="sec-title"><span class="sec-dot"></span>Alur Design Thinking</div>
+          <span class="sec-tag">5 Tahap Iteratif</span>
+        </div>
+        <div class="dt-steps">
+          <div class="dt-step">
+            <span class="dt-step-num">1</span>
+            <span class="dt-step-name">Empathize</span>
+            <span class="dt-step-sub">Observasi kebutuhan anak ASD</span>
+          </div>
+          <div class="dt-step">
+            <span class="dt-step-num">2</span>
+            <span class="dt-step-name">Define</span>
+            <span class="dt-step-sub">10 masalah, 5 HMW, Journey</span>
+          </div>
+          <div class="dt-step">
+            <span class="dt-step-num">3</span>
+            <span class="dt-step-name">Ideate</span>
+            <span class="dt-step-sub">Matriks ide &amp; pilih AutiPlan</span>
+          </div>
+          <div class="dt-step">
+            <span class="dt-step-num">4</span>
+            <span class="dt-step-name">Prototype</span>
+            <span class="dt-step-sub">Figma &amp; APK Flutter v1–v2</span>
+          </div>
+          <div class="dt-step">
+            <span class="dt-step-num">5</span>
+            <span class="dt-step-name">Test</span>
+            <span class="dt-step-sub">Uji tatap muka 3 responden</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card eval-card">
+        <div class="sec-head" style="margin-bottom: 8px;">
+          <div class="sec-title"><span class="sec-dot"></span>Hasil Uji Coba Lapangan</div>
+          <span class="sec-tag">Malang · 8 Nov 2026</span>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-box">
+            <div class="kpi-val">78,3%</div>
+            <div class="kpi-lbl"><strong>Kategori BAIK</strong>Kelayakan keseluruhan (94/120)</div>
+          </div>
+          <div class="kpi-box soft">
+            <div class="kpi-val">86,7%</div>
+            <div class="kpi-lbl"><strong>SANGAT BAIK</strong>Skor tertinggi: Isi / Materi</div>
+          </div>
+        </div>
+        <div class="bars-list">
+          <div class="bar-row">
+            <div class="bar-top"><span>Isi / Materi (Kejelasan jadwal &amp; format Dulu → Sekarang)</span><span>86,7%</span></div>
+            <div class="bar-track"><div class="bar-fill best" style="width: 86.7%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-top"><span>Kemanfaatan, Tampilan, Kebutuhan, Keterbacaan, Kemenarikan</span><span>80,0%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-top"><span>Kemudahan Penggunaan (Perlu panduan awal / onboarding)</span><span>73,3%</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width: 73.3%;"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-top"><span>Kepraktisan (Prioritas perbaikan: template rutinitas 1 klik)</span><span>66,7%</span></div>
+            <div class="bar-track"><div class="bar-fill priority" style="width: 66.7%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND 5: FOOTER IDENTITAS KELOMPOK & QR -->
+  <footer class="band footer-card">
+    <div>
+      <div class="team-title">
+        <span>Tim Pengembang — Kelompok 8 · Offering G6 (2026)</span>
+        <span class="team-badge">Manajemen Inovasi Pendidikan</span>
+      </div>
+      <table class="team-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Lengkap</th>
+            <th>NIM</th>
+            <th>Program Studi</th>
+            <th>Peran</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td class="td-name">Asyam Sakhi Maulana</td>
+            <td class="td-nim">240535600363</td>
+            <td>S1 Teknik Informatika</td>
+            <td class="td-role">Ketua</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td class="td-name">Aditya Ananda Kasi</td>
+            <td class="td-nim">240535606063</td>
+            <td>S1 Teknik Informatika</td>
+            <td class="td-role">Developer</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td class="td-name">Zainur Rohman</td>
+            <td class="td-nim">250771623553</td>
+            <td>S1 Pariwisata</td>
+            <td class="td-role">Memandu Uji Coba</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td class="td-name">Muchammad Zainuddin</td>
+            <td class="td-nim">250611602556</td>
+            <td>S1 Pend. Jasmani, Kesehatan, &amp; Rekreasi (PJKR)</td>
+            <td class="td-role">Penyusun Instrumen</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td class="td-name">Martinoes Cristian Saputra</td>
+            <td class="td-nim">250771602183</td>
+            <td>S1 Pariwisata</td>
+            <td class="td-role">Memandu Uji Coba</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="lecturer-bar">
+        <span><strong>Dosen Pengampu:</strong> Dr. M. Luthfi Oktarianto, M.Pd., MCE.</span>
+        <span><strong>Universitas Negeri Malang</strong> · 2026</span>
+      </div>
+    </div>
+
+    <div class="qr-panel">
+      <div class="qr-head">Scan &amp; Coba Langsung</div>
+      <div class="qr-grid">
+        <div class="qr-item">
+          <img src="assets/qr_apk.png" alt="QR Code Unduh APK AutiPlan" />
+          <div class="qr-title">Unduh APK</div>
+          <div class="qr-sub">app-release.apk</div>
+        </div>
+        <div class="qr-item">
+          <img src="assets/qr_figma.png" alt="QR Code UI UX Figma" />
+          <div class="qr-title">UI/UX Figma</div>
+          <div class="qr-sub">Desain Interaktif</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

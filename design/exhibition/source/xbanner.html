@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>X-Banner AutiPlan - Kelompok 8 Offering G6</title>
+<style>
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Lexend';
+    src: url('assets/fonts/Lexend-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Inter';
+    src: url('assets/fonts/Inter-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 900px;
+    height: 2400px;
+    overflow: hidden;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #183B4A;
+    background: linear-gradient(175deg, #F7FCFD 0%, #ECF6F8 36%, #E3F1F4 70%, #F2F9FA 100%);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .banner {
+    position: relative;
+    width: 900px;
+    height: 2400px;
+    padding: 38px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+    overflow: hidden;
+  }
+
+  /* Organic calm-soft background blobs & subtle top dots */
+  .bg-blobs {
+    position: absolute;
+    inset: 0;
+    width: 900px;
+    height: 2400px;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .dots-grid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 900px;
+    height: 520px;
+    background-image: radial-gradient(rgba(46, 116, 135, 0.11) 1.3px, transparent 1.3px);
+    background-size: 20px 20px;
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 100%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .sec {
+    position: relative;
+    z-index: 1;
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1.5px solid #CFE3EA;
+    border-radius: 20px;
+    padding: 15px 18px;
+    box-shadow: 0 12px 32px rgba(24, 59, 74, 0.075);
+  }
+
+  .eyebrow-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .sec-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Lexend', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #183B4A;
+    letter-spacing: -0.1px;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #236A7E;
+    flex-shrink: 0;
+  }
+  .pill-tag {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    color: #236A7E;
+    background: #E8F4F7;
+    border: 1px solid #C5E0E8;
+    padding: 3px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* ==================== 1. TOP INSTITUTIONAL + HERO ==================== */
+  .hero-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+  }
+  .inst-bar {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1.5px solid #CDE2E9;
+    border-radius: 999px;
+    padding: 6px 14px 6px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 8px 22px rgba(24, 59, 74, 0.06);
+  }
+  .inst-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .inst-logo-wrap {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #D9EAEF;
+  }
+  .inst-logo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .inst-name {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #183B4A;
+    letter-spacing: 0.3px;
+  }
+  .inst-sub {
+    font-size: 10px;
+    color: #4D7382;
+    font-weight: 500;
+  }
+  .inst-right {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #1E5466 0%, #2E7487 100%);
+    padding: 6px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.5px;
+  }
+
+  .brand-squircle {
+    background: #FFFFFF;
+    border-radius: 26px;
+    padding: 11px 18px;
+    border: 1.5px solid #D3E8EE;
+    box-shadow: 0 14px 36px rgba(35, 106, 126, 0.14), 0 0 0 6px rgba(255, 255, 255, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .brand-squircle img {
+    height: 82px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .hero-headline {
+    text-align: center;
+    font-family: 'Lexend', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.14;
+    letter-spacing: -0.6px;
+    color: #143644;
+  }
+  .hero-headline .accent {
+    color: #236A7E;
+  }
+  .hero-desc {
+    text-align: center;
+    font-size: 13.5px;
+    line-height: 1.46;
+    color: #365C6B;
+    max-width: 720px;
+  }
+  .hero-pills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .hero-pill {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.8px;
+    font-weight: 500;
+    color: #1D5263;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #C6E0E8;
+    padding: 5px 13px;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(24, 59, 74, 0.04);
+  }
+
+  /* ==================== 2. STAGGERED 3-PHONE SHOWCASE ==================== */
+  .showcase-stage {
+    background: linear-gradient(180deg, rgba(255,255,255,0.88) 0%, rgba(235,246,248,0.92) 100%);
+    border: 1.5px solid #C7E0E8;
+    border-radius: 24px;
+    padding: 16px 20px 16px;
+    box-shadow: 0 14px 36px rgba(24, 59, 74, 0.08);
+  }
+  .stage-eyebrow {
+    text-align: center;
+    font-family: 'Lexend', sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #236A7E;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .staggered-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 24px;
+    padding: 4px 8px 4px;
+  }
+  .phone-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .phone-slot.side {
+    width: 214px;
+    margin-bottom: 4px;
+  }
+  .phone-slot.center {
+    width: 244px;
+    z-index: 3;
+  }
+  .bezel {
+    background: linear-gradient(160deg, #243D49 0%, #13252E 100%);
+    border-radius: 28px;
+    padding: 8px;
+    box-shadow: 0 18px 34px rgba(19, 37, 46, 0.22), inset 0 0 0 1.5px rgba(255, 255, 255, 0.16);
+  }
+  .bezel.left-tilt {
+    transform: rotate(-2.2deg);
+    width: 196px;
+  }
+  .bezel.right-tilt {
+    transform: rotate(2.2deg);
+    width: 196px;
+  }
+  .bezel.hero-center {
+    width: 226px;
+    border-radius: 30px;
+    padding: 9px;
+    box-shadow: 0 22px 46px rgba(24, 72, 88, 0.26), 0 0 0 5px rgba(169, 214, 224, 0.35), inset 0 0 0 1.5px rgba(255, 255, 255, 0.22);
+  }
+  .speaker {
+    width: 44px;
+    height: 4px;
+    border-radius: 999px;
+    background: #3B5867;
+    margin: 0 auto 5px;
+  }
+  .screen {
+    border-radius: 20px;
+    overflow: hidden;
+    background: #EEF5F6;
+  }
+  .bezel.left-tilt .screen,
+  .bezel.right-tilt .screen {
+    width: 180px;
+    height: 408px;
+  }
+  .bezel.hero-center .screen {
+    width: 208px;
+    height: 472px;
+    border-radius: 21px;
+  }
+  .screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+  .ph-cap {
+    text-align: center;
+  }
+  .ph-cap-t {
+    font-family: 'Lexend', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: #163947;
+  }
+  .ph-cap-d {
+    font-size: 10.2px;
+    line-height: 1.28;
+    color: #466B79;
+  }
+
+  .mini-callouts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 13px;
+  }
+  .mini-card {
+    background: #FFFFFF;
+    border: 1.3px solid #CFE4EB;
+    border-radius: 15px;
+    padding: 8px 11px;
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 11px;
+    align-items: center;
+    box-shadow: 0 5px 14px rgba(24, 59, 74, 0.05);
+  }
+  .mini-thumb {
+    width: 52px;
+    height: 80px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1.5px solid #223A45;
+    background: #EEF5F6;
+  }
+  .mini-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .mini-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11.8px;
+    font-weight: 600;
+    color: #183B4A;
+    margin-bottom: 3px;
+  }
+  .mini-desc {
+    font-size: 10.4px;
+    line-height: 1.34;
+    color: #436876;
+  }
+
+  /* ==================== 3. BENTO: MASALAH + TEMA & 6 FITUR ==================== */
+  .bento {
+    display: grid;
+    grid-template-columns: 1.06fr 1fr;
+    gap: 14px;
+  }
+  .why-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .why-item {
+    background: #F4FAFB;
+    border: 1px solid #D8ECF1;
+    border-radius: 11px;
+    padding: 8px 10px;
+    font-size: 10.9px;
+    line-height: 1.35;
+    color: #254B5A;
+  }
+  .why-item.sol {
+    background: #E9F5F7;
+    border-color: #B5DAE3;
+  }
+  .why-item strong { color: #143644; }
+  .theme-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin-top: 8px;
+  }
+  .t-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #F7FBFC;
+    border: 1px solid #D3E7ED;
+    border-radius: 9px;
+    padding: 5px 7px;
+  }
+  .sw {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    border: 1px solid rgba(24,59,74,0.15);
+  }
+  .sw.o { background: linear-gradient(135deg, #9CC8D4, #5E98A8); }
+  .sw.s { background: linear-gradient(135deg, #B8DFBF, #6CAE7C); }
+  .sw.w { background: linear-gradient(135deg, #F5DEC0, #DDA86E); }
+  .t-name {
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.8px;
+    font-weight: 600;
+    color: #183B4A;
+    line-height: 1.1;
+  }
+
+  .feat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .feat-box {
+    background: #F3FAFB;
+    border: 1px solid #D4E8EE;
+    border-radius: 11px;
+    padding: 8px 9px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10.7px;
+    font-weight: 500;
+    color: #1A4252;
+    line-height: 1.24;
+  }
+  .f-num {
+    width: 20px;
+    height: 20px;
+    border-radius: 7px;
+    background: #236A7E;
+    color: #FFFFFF;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ==================== 4. CAREGIVER SPOTLIGHT ==================== */
+  .caregiver-card {
+    background: linear-gradient(135deg, rgba(255,255,255,0.96) 0%, rgba(238,247,249,0.95) 100%);
+    border: 1.5px solid #CBE2EA;
+    border-radius: 20px;
+    padding: 14px 18px;
+    box-shadow: 0 10px 28px rgba(24, 59, 74, 0.07);
+  }
+  .cg-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 16px;
+    align-items: center;
+  }
+  .cg-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    align-items: center;
+    background: #FFFFFF;
+    border: 1.2px solid #D3E6EC;
+    border-radius: 15px;
+    padding: 9px 12px;
+  }
+  .cg-frame {
+    height: 214px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1.5px solid #CFE3E9;
+    background: #F6F9FA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cg-frame img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+  .cg-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .cg-badge {
+    align-self: flex-start;
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.5px;
+    font-weight: 600;
+    color: #1F685F;
+    background: #E4F4F0;
+    border: 1px solid #BCE0D7;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .cg-title {
+    font-family: 'Lexend', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #183B4A;
+    line-height: 1.22;
+  }
+  .cg-desc {
+    font-size: 10.6px;
+    line-height: 1.38;
+    color: #426775;
+  }
+  .tech-strip {
+    margin-top: 10px;
+    background: #EBF5F7;
+    border: 1px solid #CDE3EA;
+    border-radius: 10px;
+    padding: 6px 12px;
+    text-align: center;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.3px;
+    font-weight: 500;
+    color: #1F5768;
+  }
+
+  /* ==================== 5. DESIGN THINKING + UJI COBA DONUT ==================== */
+  .dt-eval-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .dt-strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+  .dt-pill {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1.3px solid #CFE3EA;
+    border-radius: 13px;
+    padding: 8px 8px;
+    text-align: center;
+    box-shadow: 0 5px 14px rgba(24, 59, 74, 0.05);
+  }
+  .dt-badge {
+    display: inline-block;
+    font-family: 'Lexend', sans-serif;
+    font-size: 9.2px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background: #236A7E;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 3px;
+  }
+  .dt-name {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #183B4A;
+  }
+  .dt-sub {
+    font-size: 9.4px;
+    line-height: 1.2;
+    color: #4B707E;
+    margin-top: 2px;
+  }
+
+  .eval-bento {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .donut-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #F3FAFB;
+    border: 1.3px solid #CCE3EA;
+    border-radius: 16px;
+    padding: 12px 14px;
+  }
+  .donut-svg-wrap {
+    position: relative;
+    width: 102px;
+    height: 102px;
+    flex-shrink: 0;
+  }
+  .donut-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .donut-pct {
+    font-family: 'Lexend', sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #163B4A;
+    line-height: 1;
+  }
+  .donut-cat {
+    font-family: 'Lexend', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    color: #236A7E;
+    margin-top: 2px;
+  }
+  .donut-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .donut-meta strong {
+    font-family: 'Lexend', sans-serif;
+    font-size: 12px;
+    color: #183B4A;
+  }
+  .donut-meta span {
+    font-size: 10px;
+    line-height: 1.3;
+    color: #466B79;
+  }
+
+  .bars-side {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .top-score-pill {
+    align-self: flex-start;
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #195E56;
+    background: #E3F4F0;
+    border: 1px solid #B6DED4;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 2px;
+  }
+  .b-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .b-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.4px;
+    font-weight: 500;
+    color: #1F4757;
+  }
+  .b-top span:last-child {
+    font-family: 'Lexend', sans-serif;
+    font-weight: 600;
+    color: #184E60;
+  }
+  .b-track {
+    width: 100%;
+    height: 7.5px;
+    border-radius: 999px;
+    background: #E4F1F4;
+    overflow: hidden;
+  }
+  .b-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #5BA0B1 0%, #236A7E 100%);
+  }
+  .b-fill.best { background: linear-gradient(90deg, #3D968A 0%, #1E6D64 100%); }
+  .b-fill.low  { background: linear-gradient(90deg, #95BDC7 0%, #5B8C9B 100%); }
+
+  /* ==================== 6. DEEP OCEAN FOOTER ==================== */
+  .footer-deep {
+    background: linear-gradient(135deg, #143746 0%, #205467 55%, #2A6C80 100%);
+    border-radius: 22px;
+    padding: 16px 20px;
+    color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 1fr 246px;
+    gap: 16px;
+    align-items: center;
+    box-shadow: 0 14px 34px rgba(20, 55, 70, 0.22);
+    border: 1.5px solid rgba(255, 255, 255, 0.16);
+  }
+  .f-head {
+    font-family: 'Lexend', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: #CBEBF2;
+    margin-bottom: 8px;
+  }
+  .f-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10.1px;
+  }
+  .f-table th {
+    text-align: left;
+    font-family: 'Lexend', sans-serif;
+    font-size: 8.8px;
+    font-weight: 600;
+    color: #AEDAE4;
+    text-transform: uppercase;
+    letter-spacing: 0.45px;
+    padding: 4px 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  }
+  .f-table td {
+    padding: 5px 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #F2FAFC;
+    white-space: nowrap;
+  }
+  .f-table tr:last-child td { border-bottom: none; }
+  .f-name { font-weight: 600; color: #FFFFFF; }
+  .f-nim  { font-family: 'Lexend', sans-serif; font-size: 10px; color: #CBEBF2; }
+  .f-role { font-weight: 600; color: #AEE5DC; }
+  .f-lecturer {
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 10.4px;
+    color: #DCF2F6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .qr-white-box {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 11px 12px;
+    color: #183B4A;
+    box-shadow: 0 8px 20px rgba(10, 28, 36, 0.24);
+  }
+  .qr-box-head {
+    font-family: 'Lexend', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 8px;
+    color: #163B4A;
+  }
+  .qr-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .qr-card {
+    background: #F4FAFB;
+    border: 1px solid #D0E5EC;
+    border-radius: 11px;
+    padding: 7px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .qr-card img {
+    width: 92px;
+    height: 92px;
+    display: block;
+  }
+  .qr-lbl {
+    font-family: 'Lexend', sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #163B4A;
+    line-height: 1.1;
+  }
+  .qr-sub {
+    font-size: 9px;
+    color: #4D7280;
+    line-height: 1.1;
+  }
+</style>
+</head>
+<body>
+<div class="banner">
+  <!-- Organic calm-soft background blobs -->
+  <svg class="bg-blobs" viewBox="0 0 900 2400" fill="none">
+    <circle cx="810" cy="180" r="240" fill="#C6E4EC" opacity="0.45"/>
+    <circle cx="70" cy="430" r="210" fill="#D4EBE0" opacity="0.38"/>
+    <circle cx="820" cy="1180" r="260" fill="#F8EEE1" opacity="0.48"/>
+    <circle cx="90" cy="1760" r="240" fill="#C6E4EC" opacity="0.4"/>
+    <circle cx="780" cy="2120" r="210" fill="#D4EBE0" opacity="0.32"/>
+  </svg>
+  <div class="dots-grid"></div>
+
+  <!-- 1. TOP INSTITUTIONAL BAR & HERO -->
+  <header class="sec hero-wrap">
+    <div class="inst-bar">
+      <div class="inst-left">
+        <div class="inst-logo-wrap">
+          <img src="assets/logo_um.png" alt="Logo UM" />
+        </div>
+        <div>
+          <div class="inst-name">UNIVERSITAS NEGERI MALANG</div>
+          <div class="inst-sub">Pameran Inovasi · Manajemen Inovasi Pendidikan</div>
+        </div>
+      </div>
+      <div class="inst-right">OFFERING G6 · KELOMPOK 8 · 2026</div>
+    </div>
+
+    <div class="brand-squircle">
+      <img src="assets/logo_autiplan_trim.jpg" alt="Logo AutiPlan" />
+    </div>
+
+    <h1 class="hero-headline">
+      Rutinitas Tenang,<br/>
+      <span class="accent">Tanpa Cemas Mendadak.</span>
+    </h1>
+
+    <p class="hero-desc">
+      Aplikasi penjadwalan visual tenang dua sisi (<strong>Pengasuh ↔ Anak</strong>) untuk membantu anak dengan
+      <strong>Autism Spectrum Disorder (ASD)</strong> dan <em>caregiver</em> mengelola rutinitas sehari-hari secara terstruktur.
+    </p>
+
+    <div class="hero-pills">
+      <span class="hero-pill">Android APK v1.0.0</span>
+      <span class="hero-pill">Flutter &amp; Firebase Real-Time</span>
+      <span class="hero-pill">3 Tema Calm Sensory</span>
+    </div>
+  </header>
+
+  <!-- 2. STAGGERED 3-PHONE HERO SHOWCASE + 2 MINI CALLOUTS -->
+  <section class="sec showcase-stage">
+    <div class="stage-eyebrow">Antarmuka Sisi Anak · Ramah Sensorik &amp; Tanpa Pop-Up Mengejutkan</div>
+
+    <div class="staggered-row">
+      <div class="phone-slot side">
+        <div class="bezel left-tilt">
+          <div class="speaker"></div>
+          <div class="screen"><img src="assets/anak_6.png" alt="Jadwal Hari Ini" /></div>
+        </div>
+        <div class="ph-cap">
+          <div class="ph-cap-t">Jadwal Hari Ini</div>
+          <div class="ph-cap-d">Penanda aktif &amp; banner lembut</div>
+        </div>
+      </div>
+
+      <div class="phone-slot center">
+        <div class="bezel hero-center">
+          <div class="speaker"></div>
+          <div class="screen"><img src="assets/anak_3.png" alt="Perubahan Dulu Sekarang" /></div>
+        </div>
+        <div class="ph-cap">
+          <div class="ph-cap-t">Perubahan "Dulu → Sekarang"</div>
+          <div class="ph-cap-d">Alasan tenang tanpa pop-up kaget</div>
+        </div>
+      </div>
+
+      <div class="phone-slot side">
+        <div class="bezel right-tilt">
+          <div class="speaker"></div>
+          <div class="screen"><img src="assets/anak_2.png" alt="Detail & Ceklis Langkah" /></div>
+        </div>
+        <div class="ph-cap">
+          <div class="ph-cap-t">Detail &amp; Ceklis Langkah</div>
+          <div class="ph-cap-d">Panduan bernomor 1–3 mandiri</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mini-callouts">
+      <div class="mini-card">
+        <div class="mini-thumb"><img src="assets/anak_4.png" alt="Tombol Darurat" /></div>
+        <div>
+          <div class="mini-title">Tombol Darurat 1 Sentuhan</div>
+          <div class="mini-desc">Layar <em>"Butuh bantuan?"</em> langsung menelepon pengasuh utama secara aman &amp; tenang saat anak panik.</div>
+        </div>
+      </div>
+      <div class="mini-card">
+        <div class="mini-thumb"><img src="assets/anak_5.png" alt="Apresiasi Mandiri" /></div>
+        <div>
+          <div class="mini-title">Apresiasi Positif Mandiri</div>
+          <div class="mini-desc">Layar <em>"Kamu berhasil!"</em> memberi penguatan positif dan menampilkan kegiatan berikutnya setelah selesai tepat waktu.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BENTO: MENGAPA AUTIPLAN + 3 TEMA & 6 FITUR -->
+  <section class="sec bento">
+    <div class="glass-card">
+      <div class="eyebrow-row">
+        <div class="sec-label"><span class="dot"></span>Mengapa AutiPlan?</div>
+        <span class="pill-tag">Define &amp; Ideate</span>
+      </div>
+      <div class="why-blocks">
+        <div class="why-item">
+          <strong>Tantangan &amp; Celah:</strong> Anak ASD bergantung pada rutinitas; perubahan mendadak memicu cemas &amp; bingung. Kalender umum ramai tombol/pop-up, sedangkan jadwal dinding SLB statis.
+        </div>
+        <div class="why-item sol">
+          <strong>Inovasi AutiPlan:</strong> Menghubungkan Pengasuh &amp; Anak secara <em>real-time</em> dengan antarmuka pastel tenang, pengingat transisi 15 menit, dan ubin ikon 48dp.
+        </div>
+      </div>
+      <div class="theme-row">
+        <div class="t-chip"><span class="sw o"></span><span class="t-name">Ocean Calm</span></div>
+        <div class="t-chip"><span class="sw s"></span><span class="t-name">Sunny Meadow</span></div>
+        <div class="t-chip"><span class="sw w"></span><span class="t-name">Warm Sunrise</span></div>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <div class="eyebrow-row">
+        <div class="sec-label"><span class="dot"></span>6 Fitur Utama</div>
+        <span class="pill-tag">Dua Peran</span>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-box"><span class="f-num">1</span>Jadwal Visual &amp; Ceklis Langkah</div>
+        <div class="feat-box"><span class="f-num">2</span>Banner Kalm "Dulu → Sekarang"</div>
+        <div class="feat-box"><span class="f-num">3</span>Multi-Anak &amp; 9 Kategori Ikon</div>
+        <div class="feat-box"><span class="f-num">4</span>Pengingat Transisi 15 Menit</div>
+        <div class="feat-box"><span class="f-num">5</span>Status "Sudah Dilihat Anak"</div>
+        <div class="feat-box"><span class="f-num">6</span>Tombol Darurat Cepat</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SISI PENGASUH SPOTLIGHT -->
+  <section class="sec caregiver-card">
+    <div class="eyebrow-row">
+      <div class="sec-label"><span class="dot"></span>TERHUBUNG REAL-TIME DENGAN PENGASUH (CAREGIVER)</div>
+      <span class="pill-tag">Sinkron Cloud Firestore &amp; FCM</span>
+    </div>
+    <div class="cg-grid">
+      <div class="cg-item">
+        <div class="cg-frame"><img src="assets/ot03_clean.png" alt="Beranda Pengasuh" /></div>
+        <div class="cg-copy">
+          <span class="cg-badge">Pantauan Pengasuh</span>
+          <div class="cg-title">Beranda &amp; Status "Sudah Dilihat"</div>
+          <div class="cg-desc">Kelola profil multi-anak (Rafi &amp; Atalia), pantau progres harian, dan lihat konfirmasi real-time saat perubahan jadwal dibuka anak.</div>
+        </div>
+      </div>
+      <div class="cg-item">
+        <div class="cg-frame"><img src="assets/ot11_crop.png" alt="Ubah Jadwal dan Pratinjau" /></div>
+        <div class="cg-copy">
+          <span class="cg-badge">Pratinjau Langsung</span>
+          <div class="cg-title">Ubah Jadwal &amp; Pesan Penenang</div>
+          <div class="cg-desc">Pengasuh menulis pesan penenang hingga 120 karakter dan melihat langsung pratinjau tampilan "Dulu → Sekarang" di HP anak sebelum mengirim.</div>
+        </div>
+      </div>
+    </div>
+    <div class="tech-strip">
+      Flutter (Android APK v1.0.0) · Firebase Auth · Cloud Firestore · FCM · Lexend &amp; Inter · Lucide Icons
+    </div>
+  </section>
+
+  <!-- 5. DESIGN THINKING & HASIL UJI COBA -->
+  <section class="sec dt-eval-wrap">
+    <div class="dt-strip">
+      <div class="dt-pill">
+        <span class="dt-badge">1</span>
+        <div class="dt-name">Empathize</div>
+        <div class="dt-sub">Pahami rutinitas ASD</div>
+      </div>
+      <div class="dt-pill">
+        <span class="dt-badge">2</span>
+        <div class="dt-name">Define</div>
+        <div class="dt-sub">10 masalah, 5 HMW, Journey</div>
+      </div>
+      <div class="dt-pill">
+        <span class="dt-badge">3</span>
+        <div class="dt-name">Ideate</div>
+        <div class="dt-sub">Matriks ide &amp; pilih AutiPlan</div>
+      </div>
+      <div class="dt-pill">
+        <span class="dt-badge">4</span>
+        <div class="dt-name">Prototype</div>
+        <div class="dt-sub">Figma &amp; APK Flutter v1–v2</div>
+      </div>
+      <div class="dt-pill">
+        <span class="dt-badge">5</span>
+        <div class="dt-name">Test</div>
+        <div class="dt-sub">Uji tatap muka 3 responden</div>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <div class="eyebrow-row" style="margin-bottom: 10px;">
+        <div class="sec-label"><span class="dot"></span>Hasil Uji Coba Lapangan</div>
+        <span class="pill-tag">Malang · 8 November 2026 · 3 Responden</span>
+      </div>
+      <div class="eval-bento">
+        <div class="donut-box">
+          <div class="donut-svg-wrap">
+            <svg width="102" height="102" viewBox="0 0 102 102">
+              <circle cx="51" cy="51" r="42" fill="none" stroke="#DCECEF" stroke-width="11"/>
+              <circle cx="51" cy="51" r="42" fill="none" stroke="#236A7E" stroke-width="11"
+                      stroke-linecap="round" stroke-dasharray="206.63 57.26"
+                      transform="rotate(-90 51 51)"/>
+            </svg>
+            <div class="donut-center">
+              <span class="donut-pct">78,3%</span>
+              <span class="donut-cat">BAIK</span>
+            </div>
+          </div>
+          <div class="donut-meta">
+            <strong>Kelayakan Total</strong>
+            <span>Skor 94 / 120 dari angket 8 aspek &amp; observasi langsung.</span>
+          </div>
+        </div>
+
+        <div class="bars-side">
+          <span class="top-score-pill">Skor Tertinggi: 86,7% Isi / Materi · Kategori SANGAT BAIK</span>
+          <div class="b-row">
+            <div class="b-top"><span>Isi / Materi (Kejelasan jadwal &amp; format Dulu → Sekarang)</span><span>86,7%</span></div>
+            <div class="b-track"><div class="b-fill best" style="width: 86.7%;"></div></div>
+          </div>
+          <div class="b-row">
+            <div class="b-top"><span>5 Aspek (Kemanfaatan, Tampilan, Kebutuhan, Keterbacaan, Kemenarikan)</span><span>80,0%</span></div>
+            <div class="b-track"><div class="b-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="b-row">
+            <div class="b-top"><span>Kemudahan Penggunaan (Rencana lanjut: panduan awal / onboarding)</span><span>73,3%</span></div>
+            <div class="b-track"><div class="b-fill" style="width: 73.3%;"></div></div>
+          </div>
+          <div class="b-row">
+            <div class="b-top"><span>Kepraktisan (Prioritas perbaikan: template rutinitas 1 klik)</span><span>66,7%</span></div>
+            <div class="b-track"><div class="b-fill low" style="width: 66.7%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. DEEP OCEAN FOOTER: IDENTITAS LENGKAP & DUAL QR -->
+  <footer class="sec footer-deep">
+    <div>
+      <div class="f-head">TIM PENGEMBANG · KELOMPOK 8 · OFFERING G6 (2026)</div>
+      <table class="f-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Lengkap</th>
+            <th>NIM</th>
+            <th>Prodi</th>
+            <th>Peran</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td class="f-name">Asyam Sakhi Maulana</td>
+            <td class="f-nim">240535600363</td>
+            <td>S1 Teknik Informatika</td>
+            <td class="f-role">Ketua</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td class="f-name">Aditya Ananda Kasi</td>
+            <td class="f-nim">240535606063</td>
+            <td>S1 Teknik Informatika</td>
+            <td class="f-role">Developer</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td class="f-name">Zainur Rohman</td>
+            <td class="f-nim">250771623553</td>
+            <td>S1 Pariwisata</td>
+            <td class="f-role">Memandu Uji Coba</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td class="f-name">Muchammad Zainuddin</td>
+            <td class="f-nim">250611602556</td>
+            <td>S1 PJKR</td>
+            <td class="f-role">Penyusun Instrumen</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td class="f-name">Martinoes Cristian Saputra</td>
+            <td class="f-nim">250771602183</td>
+            <td>S1 Pariwisata</td>
+            <td class="f-role">Memandu Uji Coba</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="f-lecturer">
+        <span><strong>Dosen Pengampu:</strong> Dr. M. Luthfi Oktarianto, M.Pd., MCE.</span>
+        <span>Universitas Negeri Malang</span>
+      </div>
+    </div>
+
+    <div class="qr-white-box">
+      <div class="qr-box-head">Scan &amp; Coba Langsung</div>
+      <div class="qr-pair">
+        <div class="qr-card">
+          <img src="assets/qr_apk.png" alt="QR Code Unduh APK" />
+          <div class="qr-lbl">Unduh APK</div>
+          <div class="qr-sub">app-release.apk</div>
+        </div>
+        <div class="qr-card">
+          <img src="assets/qr_figma.png" alt="QR Code UI UX Figma" />
+          <div class="qr-lbl">UI/UX Figma</div>
+          <div class="qr-sub">Desain Interaktif</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

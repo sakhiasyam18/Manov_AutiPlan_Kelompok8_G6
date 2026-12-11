@@ -1,0 +1,20 @@
+AutiPlan — Dokumentasi Inovasi, Desain UI/UX, dan Media Pameran
+Hak Cipta (c) 2026 Kelompok 8, Offering G6 — Mata Kuliah Manajemen Inovasi
+Universitas Negeri Malang
+
+Anggota Tim:
+- Asyam Sakhi Maulana (240535600363)
+- Aditya Ananda Kasi (240535606063)
+- Zainur Rohman (250771623553)
+- Muchammad Zainuddin (250611602556)
+- Martinoes Cristian Saputra (250771602183)
+
+Dosen Pengampu:
+- Dr. M. Luthfi Oktarianto, M.Pd., MCE.
+
+Ketentuan Penggunaan:
+1. Seluruh dokumen laporan Design Thinking, desain UI/UX Figma, poster, dan X-banner dalam repositori ini dipublikasikan untuk keperluan dokumentasi akademik, portofolio, serta pembelajaran non-komersial dengan mencantumkan atribusi kepada Tim Pengembang Kelompok 8 (Offering G6, Universitas Negeri Malang).
+2. Aset pihak ketiga yang digunakan pada produk aplikasi Android AutiPlan (`app-release.apk`) tetap tunduk pada lisensi masing-masing:
+   - Flutter SDK & paket Firebase (`firebase_auth`, `cloud_firestore`, `firebase_messaging`): BSD-3-Clause / Open-source
+   - Lucide Icons (`lucide_icons_flutter`): MIT License
+   - Tipografi `Lexend` & `Inter`: Open-source (Google Fonts)

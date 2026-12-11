@@ -1,0 +1,38 @@
+# Private local archive (raw drafts, unredacted PDFs with signatures/biodata, raw media, zips)
+local-private/
+**/local-private/
+
+# Draft JSON exports containing member biodata, phone numbers, emails, and base64 signatures
+DRAF_*.json
+*draf*.json
+
+# Signed / unredacted documents
+*ttd*.pdf
+*TTD*.pdf
+
+# Raw Word documents (converted PDFs live in docs/)
+*.docx
+*.doc
+~$*.docx
+~$*.doc
+
+# Archives & large binaries (APK is distributed via Google Drive release folder)
+*.zip
+*.rar
+*.7z
+*.apk
+*.aab
+
+# Raw phone camera photos (HEIC/EXIF)
+*.heic
+*.HEIC
+
+# OS, Editor & Python temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.vscode/
