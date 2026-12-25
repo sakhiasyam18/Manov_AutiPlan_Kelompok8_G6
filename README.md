@@ -8,8 +8,9 @@
 
 *Rutinitas Tenang, Tanpa Cemas Mendadak.*
 
+[![Source Code Flutter](https://img.shields.io/badge/Flutter%20Source%20Code-adityaanandaa1%2FAutiplan-02569B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityaanandaa1/Autiplan)
 [![Platform](https://img.shields.io/badge/Platform-Android%20APK%20v1.0.0-2E7487?style=for-the-badge&logo=android&logoColor=white)](https://drive.google.com/drive/folders/1KMM0Be2G74Jf6DODG_xQ9775nt91CeUQ)
-[![Tech Stack](https://img.shields.io/badge/Stack-Flutter%20%2B%20Firebase-183B4A?style=for-the-badge&logo=flutter&logoColor=white)](#arsitektur--alur-kerja)
+[![Tech Stack](https://img.shields.io/badge/Stack-Flutter%20%2B%20Firebase%20%2B%20Cloudflare-183B4A?style=for-the-badge&logo=flutter&logoColor=white)](#arsitektur--alur-kerja)
 [![Figma UI/UX](https://img.shields.io/badge/UI%2FUX-Figma%20High--Fidelity-378194?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/yqSO2up8YLcWjsaHFDsAn3/Untitled?node-id=0-1&t=5jk4ARsPGZl5ykrO-1)
 [![Usability Score](https://img.shields.io/badge/Kelayakan-78.3%25%20(Baik)-1E6D64?style=for-the-badge)](#hasil-uji-coba-lapangan)
 [![Isi & Materi](https://img.shields.io/badge/Isi%20%26%20Materi-86.7%25%20(Sangat%20Baik)-236A7E?style=for-the-badge)](#hasil-uji-coba-lapangan)
@@ -17,9 +18,15 @@
 **Pameran Inovasi · Mata Kuliah Manajemen Inovasi Pendidikan · Offering G6 · Kelompok 8 · Tahun 2026**
 *Universitas Negeri Malang*
 
-[Unduh APK (Google Drive)](https://drive.google.com/drive/folders/1KMM0Be2G74Jf6DODG_xQ9775nt91CeUQ) · [Lihat Desain Figma](https://www.figma.com/design/yqSO2up8YLcWjsaHFDsAn3/Untitled?node-id=0-1&t=5jk4ARsPGZl5ykrO-1) · [Dokumentasi PDF](docs/05-Laporan-Akhir.pdf) · [Poster & X-Banner](#media-pameran-poster--x-banner)
+[Source Code Flutter (@adityaanandaa1)](https://github.com/adityaanandaa1/Autiplan) · [Unduh APK (Google Drive)](https://drive.google.com/drive/folders/1KMM0Be2G74Jf6DODG_xQ9775nt91CeUQ) · [Lihat Desain Figma](https://www.figma.com/design/yqSO2up8YLcWjsaHFDsAn3/Untitled?node-id=0-1&t=5jk4ARsPGZl5ykrO-1) · [Dokumentasi PDF](docs/05-Laporan-Akhir.pdf) · [Poster & X-Banner](#media-pameran-poster--x-banner)
 
 </div>
+
+> [!IMPORTANT]
+> **Pembagian Repositori & Kredit Tim (Transparansi Kontribusi)**
+>
+> * **Repositori Dokumentasi & Desain (`sakhiasyam18/Manov_AutiPlan_Kelompok8_G6` — Repo Ini):** Dikelola oleh **Asyam Sakhi Maulana** ([@sakhiasyam18](https://github.com/sakhiasyam18) — *Ketua Tim & Penanggung Jawab Dokumentasi*), berisi arsip lengkap *Design Thinking* (Empathize–Test), desain UI/UX Figma, media pameran (Poster A3 & X-Banner), dan hasil evaluasi uji coba.
+> * **Repositori Source Code Aplikasi ([`adityaanandaa1/Autiplan`](https://github.com/adityaanandaa1/Autiplan)):** **Dibuat, dikembangkan, dan dimiliki oleh Aditya Ananda Kasi** ([@adityaanandaa1](https://github.com/adityaanandaa1) — *Developer*), berisi seluruh kode sumber **Flutter (Dart)**, konfigurasi **Firebase** (*Auth, Cloud Firestore, FCM*), dan **Cloudflare Workers**.
 
 ---
 
@@ -59,11 +66,13 @@ Anak dan individu dengan *Autism Spectrum Disorder (ASD)* sangat bergantung pada
 
 ## Arsitektur & Alur Kerja
 
-### 1. Sinkronisasi Dua Peran (*Flutter + Firebase*)
+### 1. Sinkronisasi Dua Peran (*Flutter + Firebase + Cloudflare Workers*)
+
+> Kode sumber implementasi aplikasi (*Flutter, Firebase, & Cloudflare Workers*) berada di repositori resmi milik **Aditya Ananda Kasi**: **[github.com/adityaanandaa1/Autiplan](https://github.com/adityaanandaa1/Autiplan)**.
 
 ```mermaid
 flowchart LR
-    P["Pengasuh / Orang Tua (Bu Sari)"] -->|"Tambah / Ubah Jadwal & Pesan <= 120 Karakter"| FB["Firebase Backend (Auth, Cloud Firestore, FCM)"]
+    P["Pengasuh / Orang Tua (Bu Sari)"] -->|"Tambah / Ubah Jadwal & Pesan <= 120 Karakter"| FB["Firebase & Cloudflare Workers (Auth, Firestore, FCM)"]
     FB -->|"Notifikasi Transisi 15 Menit & Banner Dulu -> Sekarang"| A["Anak ASD (Rafi / Atalia)"]
     A -->|"Buka Perubahan & Ceklis Langkah"| FB
     FB -->|"Update Status Sudah Dilihat Anak & Progres Harian"| P
@@ -155,12 +164,17 @@ Seluruh dokumen di bawah ini telah dikonversi ke format PDF/PNG agar dapat langs
 
 ---
 
-## Panduan Instalasi APK & Akses Prototipe
+## Panduan Source Code, Instalasi APK & Akses Prototipe
 
-1. **Unduh APK Android:** Buka folder Google Drive rilis melalui tautan [app-release.apk (Google Drive)](https://drive.google.com/drive/folders/1KMM0Be2G74Jf6DODG_xQ9775nt91CeUQ) *(versi `1.0.0`, package `com.adit.autiplan`, ukuran ~62,5 MB)*.
-2. **Instal di Perangkat Android:** Aktifkan izin *Install from unknown sources* pada perangkat Android, lalu pasang `app-release.apk` dan izinkan notifikasi (`POST_NOTIFICATIONS`) serta panggilan saat diminta.
-3. **Eksplorasi Desain Figma:** Buka kanvas interaktif di [Desain UI/UX Figma AutiPlan](https://www.figma.com/design/yqSO2up8YLcWjsaHFDsAn3/Untitled?node-id=0-1&t=5jk4ARsPGZl5ykrO-1).
-4. **Arsip Dokumentasi Uji Coba:** Tersedia pada [Folder Prototipe Awal](https://drive.google.com/drive/folders/1IwwNx1UoFmiMcyqrfUcMNQwsxjtm5KVu?usp=sharing) dan [Folder Dokumentasi Uji Coba](https://drive.google.com/drive/folders/1ciN8yvGHR8sUGXW0Jy-RpFOUznXLtXIxdU-58KEX55HZ4q4_tAXEMjidLJAaUXFM3KkmZnAP?usp=sharing).
+1. **Source Code Flutter (Karya Aditya Ananda Kasi — `@adityaanandaa1`):**
+   Seluruh kode sumber aplikasi Flutter/Dart (`lib/`, `android/`, `ios/`, `firebase/`, `worker/`, `test/`) dapat diakses langsung pada repositori resmi pengembang di **[github.com/adityaanandaa1/Autiplan](https://github.com/adityaanandaa1/Autiplan)**:
+   ```bash
+   git clone https://github.com/adityaanandaa1/Autiplan.git
+   ```
+2. **Unduh APK Android:** Buka folder Google Drive rilis melalui tautan [app-release.apk (Google Drive)](https://drive.google.com/drive/folders/1KMM0Be2G74Jf6DODG_xQ9775nt91CeUQ) *(versi `1.0.0`, package `com.adit.autiplan`, ukuran ~62,5 MB)*.
+3. **Instal di Perangkat Android:** Aktifkan izin *Install from unknown sources* pada perangkat Android, lalu pasang `app-release.apk` dan izinkan notifikasi (`POST_NOTIFICATIONS`) serta panggilan saat diminta.
+4. **Eksplorasi Desain Figma:** Buka kanvas interaktif di [Desain UI/UX Figma AutiPlan](https://www.figma.com/design/yqSO2up8YLcWjsaHFDsAn3/Untitled?node-id=0-1&t=5jk4ARsPGZl5ykrO-1).
+5. **Arsip Dokumentasi Uji Coba:** Tersedia pada [Folder Prototipe Awal](https://drive.google.com/drive/folders/1IwwNx1UoFmiMcyqrfUcMNQwsxjtm5KVu?usp=sharing) dan [Folder Dokumentasi Uji Coba](https://drive.google.com/drive/folders/1ciN8yvGHR8sUGXW0Jy-RpFOUznXLtXIxdU-58KEX55HZ4q4_tAXEMjidLJAaUXFM3KkmZnAP?usp=sharing).
 
 ---
 
@@ -203,12 +217,12 @@ Manov_AutiPlan_Kelompok8_G6/
 
 **Kelompok 8 · Offering G6 · Universitas Negeri Malang (2026)**
 
-| No | Nama Lengkap | NIM | Program Studi | Peran |
-| :---: | :--- | :---: | :--- | :--- |
-| 1 | **Asyam Sakhi Maulana** | `240535600363` | S1 Teknik Informatika | Ketua |
-| 2 | **Aditya Ananda Kasi** | `240535606063` | S1 Teknik Informatika | Developer |
-| 3 | **Zainur Rohman** | `250771623553` | S1 Pariwisata | Memandu Uji Coba |
-| 4 | **Muchammad Zainuddin** | `250611602556` | S1 Pend. Jasmani, Kesehatan, & Rekreasi (PJKR) | Menyusun Pertanyaan Wawancara |
-| 5 | **Martinoes Cristian Saputra** | `250771602183` | S1 Pariwisata | Memandu Uji Coba |
+| No | Nama Lengkap | NIM | Program Studi | Peran & Kontribusi Utama | Repositori |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | **Asyam Sakhi Maulana** | `240535600363` | S1 Teknik Informatika | **Ketua** — Manajemen proyek, *Design Thinking*, dokumentasi laporan, & media pameran | [`sakhiasyam18/Manov_AutiPlan_Kelompok8_G6`](https://github.com/sakhiasyam18/Manov_AutiPlan_Kelompok8_G6) *(Repo Dokumen)* |
+| 2 | **Aditya Ananda Kasi** | `240535606063` | S1 Teknik Informatika | **Developer** — Pemrograman aplikasi **Flutter**, integrasi **Firebase & Cloudflare Workers**, & desain Figma | [`adityaanandaa1/Autiplan`](https://github.com/adityaanandaa1/Autiplan) *(Repo Flutter Asli)* |
+| 3 | **Zainur Rohman** | `250771623553` | S1 Pariwisata | **Memandu Uji Coba** — Uji coba tatap muka & observasi responden | — |
+| 4 | **Muchammad Zainuddin** | `250611602556` | S1 Pend. Jasmani, Kesehatan, & Rekreasi (PJKR) | **Menyusun Pertanyaan Wawancara** — Instrumen wawancara, angket, & analisis umpan balik | — |
+| 5 | **Martinoes Cristian Saputra** | `250771602183` | S1 Pariwisata | **Memandu Uji Coba** — Pendampingan skenario pengujian & dokumentasi lapangan | — |
 
 **Dosen Pengampu:** Dr. M. Luthfi Oktarianto, M.Pd., MCE. — *Mata Kuliah Manajemen Inovasi Pendidikan*
